@@ -1,9 +1,10 @@
-# commands
+from game.game import show_help, show_status, quit_game 
+
 def ask_command():
   return(input("Input:"))
 
-def help():
-  print("quit: quit the game. \n help: show this menu. \n \n status: show the recources. \n")
 
-
-commands = {"help": help}
+commands = {"help": show_help,
+            "status": show_status,
+            "quit": quit_game
+           }
