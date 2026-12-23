@@ -1,10 +1,12 @@
-from game/commands import ask_command
+from game.commands import ask_command, commands
 
 def main():
   running = True
-  while running == True:
-    match ask_command():
-      case "quit":
+  while running:
+    command = ask_command()
+    if command in commands
+      commands[command]()
+      if commands[command]() == False:
         running = False
-      case _:
-        print("Unknown Command")
+      else:
+        print("Unknown Command.")
