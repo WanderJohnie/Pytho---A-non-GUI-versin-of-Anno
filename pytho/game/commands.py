@@ -1,7 +1,7 @@
 def ask_command():
-  input = input("Input:")
-  match input:
+  command = input("Input:")
+  match command:
     case "quit"
-      running = False
+      return("quit")
     case _:
       print("Unknown command.")
