@@ -10,3 +10,5 @@ def main():
         running = False
       else:
         print("Unknown Command.")
+
+main()
