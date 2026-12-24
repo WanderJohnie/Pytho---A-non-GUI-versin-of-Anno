@@ -5,7 +5,8 @@ def main():
   while running:
     command = ask_command()
     if command in commands:
-      if commands[command]() == False:
+      inpt = commands[command]()
+      if inpt == False:
         running = False
     else:
       print("Unknown Command.")
