@@ -1,7 +1,6 @@
 class Building():
-  def __init__(self, name, size, tiles_needed, build_cost = None, consumes = None, produces = None):
+  def __init__(self, name, tiles_needed, build_cost = None, consumes = None, produces = None):
     self.name = name
-    self.size = size
     self.tiles_needed = tiles_needed
 
     self.build_cost = build_cost or {}
