@@ -20,7 +20,16 @@ class Building():
         self.is_active = False
     
     def deactivate(self):
-        self.is_active = True
+        if self.is_built == True and self.is_active == True:
+          self.is_active = False
+        else:
+          print(f"{self.name} is either already inactive or not built yet.")
+    
+    def activate(self):
+          if self.is_built == True and self.is_active == False:
+          self.is_active = True
+        else:
+          print(f"{self.name} is either already active or not built yet.")
     
     def update(self, delta_time):
         pass
